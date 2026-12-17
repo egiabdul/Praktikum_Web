@@ -1,0 +1,129 @@
+{
+  "dijalankanPada": "2026-12-17T08:11:00.630Z",
+  "baseUrl": "http://localhost:3000",
+  "total": 17,
+  "lulus": 17,
+  "gagal": 0,
+  "consoleErrors": [],
+  "hasil": [
+    {
+      "id": "T01",
+      "nama": "Read kondisi awal",
+      "status": "LULUS",
+      "detail": "Halaman dashboard tampil dengan empty state 'Belum ada data barang'.",
+      "waktu": "2026-12-17T08:10:46.981Z"
+    },
+    {
+      "id": "T02",
+      "nama": "Validasi input kosong",
+      "status": "LULUS",
+      "detail": "Server Action menolak form kosong: \"Periksa kembali isian formulir.\". Error field nama=true, kategori=true, jumlah=true.",
+      "waktu": "2026-12-17T08:10:47.562Z"
+    },
+    {
+      "id": "T03.1",
+      "nama": "Create barang \"Laptop Praktikum Egi\"",
+      "status": "LULUS",
+      "detail": "Toast: \"Berhasil Barang \"Laptop Praktikum Egi\" berhasil ditambahkan.\"",
+      "waktu": "2026-12-17T08:10:48.720Z"
+    },
+    {
+      "id": "T03.2",
+      "nama": "Create barang \"Proyektor Epson EB-X06\"",
+      "status": "LULUS",
+      "detail": "Toast: \"Berhasil Barang \"Proyektor Epson EB-X06\" berhasil ditambahkan.\"",
+      "waktu": "2026-12-17T08:10:49.444Z"
+    },
+    {
+      "id": "T03.3",
+      "nama": "Create barang \"Kursi Kerja Lab\"",
+      "status": "LULUS",
+      "detail": "Toast: \"Berhasil Barang \"Kursi Kerja Lab\" berhasil ditambahkan.\"",
+      "waktu": "2026-12-17T08:10:50.323Z"
+    },
+    {
+      "id": "T03.4",
+      "nama": "Create barang \"Kabel HDMI 2 Meter\"",
+      "status": "LULUS",
+      "detail": "Toast: \"Berhasil Barang \"Kabel HDMI 2 Meter\" berhasil ditambahkan.\"",
+      "waktu": "2026-12-17T08:10:51.236Z"
+    },
+    {
+      "id": "T03.5",
+      "nama": "Create barang \"Spidol Whiteboard Snowman\"",
+      "status": "LULUS",
+      "detail": "Toast: \"Berhasil Barang \"Spidol Whiteboard Snowman\" berhasil ditambahkan.\"",
+      "waktu": "2026-12-17T08:10:52.121Z"
+    },
+    {
+      "id": "T04",
+      "nama": "Read & persistensi setelah reload",
+      "status": "LULUS",
+      "detail": "Setelah halaman dimuat ulang, tabel menampilkan 5 baris barang dari database.",
+      "waktu": "2026-12-17T08:10:53.315Z"
+    },
+    {
+      "id": "T05",
+      "nama": "Search nama barang (contains)",
+      "status": "LULUS",
+      "detail": "Pencarian \"laptop\" (?q=laptop) menampilkan 1 barang, yaitu Laptop Praktikum Egi.",
+      "waktu": "2026-12-17T08:10:54.238Z"
+    },
+    {
+      "id": "T06",
+      "nama": "Search kategori (contains)",
+      "status": "LULUS",
+      "detail": "Pencarian kategori \"Elektronik\" menampilkan 2 barang (Laptop & Proyektor), barang kategori lain tidak tampil.",
+      "waktu": "2026-12-17T08:10:54.995Z"
+    },
+    {
+      "id": "T07",
+      "nama": "Search tidak ditemukan",
+      "status": "LULUS",
+      "detail": "Pencarian \"tidakada\" menampilkan empty state \"Barang tidak ditemukan\".",
+      "waktu": "2026-12-17T08:10:55.912Z"
+    },
+    {
+      "id": "T08",
+      "nama": "Reset pencarian",
+      "status": "LULUS",
+      "detail": "Tombol reset mengembalikan tampilan seluruh 5 barang.",
+      "waktu": "2026-12-17T08:10:56.112Z"
+    },
+    {
+      "id": "T09",
+      "nama": "Update barang",
+      "status": "LULUS",
+      "detail": "Form edit terisi nilai awal (nama=\"Laptop Praktikum Egi\", jumlah=2). Setelah disimpan: nama=\"Laptop Praktikum Egi - Core i7\", jumlah 4, status Tidak Tersedia. Toast: \"Berhasil Data \"Laptop Praktikum Egi - Core i7\" berhasil diperbarui.\".",
+      "waktu": "2026-12-17T08:10:57.087Z"
+    },
+    {
+      "id": "T10",
+      "nama": "Delete barang dengan konfirmasi",
+      "status": "LULUS",
+      "detail": "Dialog konfirmasi tampil, setelah dikonfirmasi barang \"Spidol Whiteboard Snowman\" terhapus. Sisa 4 barang. Toast: \"Berhasil Barang \"Spidol Whiteboard Snowman\" berhasil dihapus.\".",
+      "waktu": "2026-12-17T08:10:57.871Z"
+    },
+    {
+      "id": "T11",
+      "nama": "Persistensi update & delete setelah reload",
+      "status": "LULUS",
+      "detail": "Setelah reload, perubahan nama/jumlah/status tersimpan dan barang yang dihapus tidak muncul kembali.",
+      "waktu": "2026-12-17T08:10:58.868Z"
+    },
+    {
+      "id": "T12",
+      "nama": "Tampilan responsif mobile",
+      "status": "LULUS",
+      "detail": "Viewport 390x844: scrollWidth=390, innerWidth=390. Kartu barang dan drawer menu mobile tampil.",
+      "waktu": "2026-12-17T08:11:00.565Z"
+    },
+    {
+      "id": "KONSOL",
+      "nama": "Pemeriksaan error console browser",
+      "status": "LULUS",
+      "detail": "Tidak ada error console/pageerror selama pengujian.",
+      "waktu": "2026-12-17T08:11:00.630Z"
+    }
+  ]
+}

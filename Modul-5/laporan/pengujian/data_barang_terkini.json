@@ -1,0 +1,38 @@
+[
+  {
+    "id": 12,
+    "namaBarang": "Kabel HDMI 2 Meter",
+    "kategori": "Aksesoris",
+    "jumlah": 8,
+    "tersedia": false,
+    "createdAt": "2026-12-17T08:10:50.915Z",
+    "updatedAt": "2026-12-17T08:10:50.915Z"
+  },
+  {
+    "id": 11,
+    "namaBarang": "Kursi Kerja Lab",
+    "kategori": "Furniture",
+    "jumlah": 12,
+    "tersedia": true,
+    "createdAt": "2026-12-17T08:10:50.013Z",
+    "updatedAt": "2026-12-17T08:10:50.013Z"
+  },
+  {
+    "id": 10,
+    "namaBarang": "Proyektor Epson EB-X06",
+    "kategori": "Elektronik",
+    "jumlah": 3,
+    "tersedia": true,
+    "createdAt": "2026-12-17T08:10:49.119Z",
+    "updatedAt": "2026-12-17T08:10:49.119Z"
+  },
+  {
+    "id": 9,
+    "namaBarang": "Laptop Praktikum Egi - Core i7",
+    "kategori": "Elektronik",
+    "jumlah": 4,
+    "tersedia": false,
+    "createdAt": "2026-12-17T08:10:48.131Z",
+    "updatedAt": "2026-12-17T08:10:56.648Z"
+  }
+]

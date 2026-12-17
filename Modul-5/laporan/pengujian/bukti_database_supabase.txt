@@ -1,0 +1,57 @@
+BUKTI QUERY DATABASE SUPABASE - INVENTARISKU
+Waktu query: 2026-12-17T08:11:19.881Z
+
+Koneksi: [{"database":"postgres","db_user":"postgres","server_addr":"2406:da18:167b:f902:af2a:eb19:167b:8252/128","server_port":5432}]
+Tabel di schema public: [{"table_name":"Barang"}]
+
+Struktur kolom tabel "Barang":
+- id | integer | nullable=NO | default=nextval('"Barang_id_seq"'::regclass)
+- namaBarang | text | nullable=NO | default=-
+- kategori | text | nullable=NO | default=-
+- jumlah | integer | nullable=NO | default=-
+- tersedia | boolean | nullable=NO | default=-
+- createdAt | timestamp without time zone | nullable=NO | default=CURRENT_TIMESTAMP
+- updatedAt | timestamp without time zone | nullable=NO | default=-
+
+Isi tabel "Barang" (4 baris):
+[
+  {
+    "id": 12,
+    "namaBarang": "Kabel HDMI 2 Meter",
+    "kategori": "Aksesoris",
+    "jumlah": 8,
+    "tersedia": false,
+    "createdAt": "2026-12-17T08:10:50.915Z",
+    "updatedAt": "2026-12-17T08:10:50.915Z"
+  },
+  {
+    "id": 11,
+    "namaBarang": "Kursi Kerja Lab",
+    "kategori": "Furniture",
+    "jumlah": 12,
+    "tersedia": true,
+    "createdAt": "2026-12-17T08:10:50.013Z",
+    "updatedAt": "2026-12-17T08:10:50.013Z"
+  },
+  {
+    "id": 10,
+    "namaBarang": "Proyektor Epson EB-X06",
+    "kategori": "Elektronik",
+    "jumlah": 3,
+    "tersedia": true,
+    "createdAt": "2026-12-17T08:10:49.119Z",
+    "updatedAt": "2026-12-17T08:10:49.119Z"
+  },
+  {
+    "id": 9,
+    "namaBarang": "Laptop Praktikum Egi - Core i7",
+    "kategori": "Elektronik",
+    "jumlah": 4,
+    "tersedia": false,
+    "createdAt": "2026-12-17T08:10:48.131Z",
+    "updatedAt": "2026-12-17T08:10:56.648Z"
+  }
+]
+
+Uji contains namaBarang "laptop" => 1 baris: Laptop Praktikum Egi - Core i7
+Uji contains kategori "Elektronik" => 2 baris: Proyektor Epson EB-X06, Laptop Praktikum Egi - Core i7

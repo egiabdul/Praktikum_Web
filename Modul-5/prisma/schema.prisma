@@ -1,0 +1,23 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// Model utama Tugas Terstruktur Modul 5: InventarisKu
+model Barang {
+  id         Int      @id @default(autoincrement())
+  namaBarang String
+  kategori   String
+  jumlah     Int
+  tersedia   Boolean
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([namaBarang])
+  @@index([kategori])
+}
